@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#09090b" />
+  <title>Our Relationship Wrapped</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700;800&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="orb orb-a" aria-hidden="true"></div>
+  <div class="orb orb-b" aria-hidden="true"></div>
+
+  <section id="gate" class="gate" aria-label="Password protection">
+    <form id="gate-form" class="gate-card">
+      <div class="gate-mark">♡</div>
+      <p class="eyebrow">PRIVATE EDITION</p>
+      <h1>For your eyes only.</h1>
+      <p class="gate-copy">Enter the secret to open our year.</p>
+      <label class="password-field">
+        <span>Password</span>
+        <input id="password-input" type="password" autocomplete="current-password" placeholder="••••••••" />
+      </label>
+      <p id="gate-error" class="gate-error" role="alert"></p>
+      <button class="primary-button" type="submit">Unwrap <span>→</span></button>
+    </form>
+  </section>
+
+  <main id="app" class="app is-locked" aria-live="polite">
+    <header class="topbar">
+      <button id="brand-button" class="brand" aria-label="Go to welcome slide">
+        <span class="brand-heart">♥</span>
+        <span>WRAPPED</span>
+      </button>
+      <div class="progress" aria-label="Slide progress">
+        <div id="progress-fill"></div>
+      </div>
+      <span id="slide-count" class="slide-count">01 / 09</span>
+    </header>
+
+    <div id="slides" class="slides">
+      <section class="slide active theme-welcome" data-slide="0">
+        <div class="welcome-grid">
+          <div class="welcome-copy">
+            <p class="eyebrow reveal">A YEAR WITH YOU</p>
+            <h1 class="hero-title reveal">Our<br><em>Relationship</em><br><span>Wrapped</span></h1>
+            <p class="subtitle reveal">365 days, one very good duo.</p>
+          </div>
+          <div class="cassette-wrap reveal" aria-label="Decorative mixtape">
+            <div class="cassette-shadow"></div>
+            <div class="cassette">
+              <div class="cassette-label">
+                <span>OUR YEAR</span>
+                <strong>US</strong>
+                <small>VOL. 2026</small>
+              </div>
+              <div class="tape-window"><i></i><b></b><i></i></div>
+            </div>
+          </div>
+        </div>
+        <button class="start-button reveal" data-next>Open our year <span>→</span></button>
+      </section>
+
+      <section class="slide theme-messages" data-slide="1">
+        <div class="slide-shell split-layout">
+          <div class="slide-copy">
+            <p class="eyebrow">THE TEXTS</p>
+            <h2>We stayed<br><em>connected.</em></h2>
+            <p class="lead">Every little ping added up to a lot.</p>
+          </div>
+          <div class="stats-stack">
+            <article class="stat-card stat-card-large reveal-card">
+              <span class="stat-label">MESSAGES SENT</span>
+              <strong class="stat-number" data-count="12486">0</strong>
+              <span class="stat-note">about <b data-count="34">0</b> a day</span>
+            </article>
+            <div class="stat-row">
+              <article class="stat-card reveal-card">
+                <span class="stat-label">LONGEST STREAK</span>
+                <strong class="stat-number small" data-count="287">0</strong>
+                <span class="stat-unit">days</span>
+              </article>
+              <article class="stat-card reveal-card">
+                <span class="stat-label">FAVORITE TIME</span>
+                <strong class="stat-text">10:42 PM</strong>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div class="message-cloud" aria-hidden="true">
+          <span>good morning ♡</span><span>thinking of you</span><span>made it!</span><span>i miss you</span>
+        </div>
+      </section>
+
+      <section class="slide theme-messages" data-slide="2">
+        <div class="slide-shell centered-layout">
+          <p class="eyebrow">THE TEXTS · CONTINUED</p>
+          <h2>Your most-used words<br><em>made a world.</em></h2>
+          <div class="word-cloud reveal-card">
+            <span class="word word-xl">love</span>
+            <span class="word word-lg">you</span>
+            <span class="word word-md">always</span>
+            <span class="word word-sm">home</span>
+            <span class="word word-md">miss</span>
+            <span class="word word-lg">goodnight</span>
+            <span class="word word-sm">cute</span>
+            <span class="word word-md">today</span>
+          </div>
+          <p class="signature-line">Most likely to be followed by: <strong>♡</strong></p>
+        </div>
+      </section>
+
+      <section class="slide theme-instagram" data-slide="3">
+        <div class="slide-shell split-layout">
+          <div class="slide-copy">
+            <p class="eyebrow">INSTAGRAM</p>
+            <h2>We spoke in<br><em>reels.</em></h2>
+            <p class="lead">The “this is so us” economy was thriving.</p>
+          </div>
+          <div class="phone-stage reveal-card">
+            <div class="phone">
+              <div class="phone-top"><span>9:41</span><i></i></div>
+              <div class="dm-header"><b>‹</b><strong>you & me</strong><b>⌕</b></div>
+              <div class="dm-bubbles">
+                <p><span>this one is us</span></p>
+                <p class="mine"><span>how do you always know</span></p>
+                <p><span>send me more ♡</span></p>
+              </div>
+            </div>
+            <div class="reel-badge badge-a">2.4k<br><span>reels sent</span></div>
+            <div class="reel-badge badge-b">#1<br><span>our duo</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide theme-instagram" data-slide="4">
+        <div class="slide-shell centered-layout">
+          <p class="eyebrow">YOUR TOP REELS</p>
+          <h2>Same vibe.<br><em>Different feeds.</em></h2>
+          <div class="reel-grid reveal-card">
+            <article class="reel-card reel-one"><span>late night<br>snack run</span><b>♪</b></article>
+            <article class="reel-card reel-two"><span>me pretending<br>I'm casual</span><b>♪</b></article>
+            <article class="reel-card reel-three"><span>our future<br>self</span><b>♪</b></article>
+          </div>
+          <p class="signature-line">Top category: <strong>things that made us laugh</strong></p>
+        </div>
+      </section>
+
+      <section class="slide theme-map" data-slide="5">
+        <div class="map-layout">
+          <div class="map-copy">
+            <p class="eyebrow">PLACES TOGETHER</p>
+            <h2>Our miles,<br><em>mapped.</em></h2>
+          </div>
+          <div class="usa-map reveal-card" aria-label="Map of places visited together">
+            <svg viewBox="0 0 760 470" role="img">
+              <path class="map-land" d="M83 91L118 74l55 8 50-15 67 15 54-8 62 17 48-6 61 24 67-2 40 30-9 40 19 35-20 38-35 22-13 46-56 23-62-4-43 38-57-2-44-30-68-4-24-31-53-10-18-43-51-19-20-47 25-40z"/>
+              <g class="map-grid"><path d="M145 84l-17 153M235 68l-16 225M335 74l-9 220M432 87l8 224M528 103l14 212M624 118l-2 147"/><path d="M102 119l510 15M89 182l544 19M111 246l501 16M151 306l405 12"/></g>
+              <g class="route">
+                <path d="M184 188 C260 142 350 238 429 180 S548 142 611 215"/>
+              </g>
+              <g class="pins">
+                <g transform="translate(184 188)"><circle r="15"/><circle r="5"/><text x="-55" y="-24">Austin</text></g>
+                <g transform="translate(310 210)"><circle r="15"/><circle r="5"/><text x="-25" y="55">Dallas</text></g>
+                <g transform="translate(429 180)"><circle r="15"/><circle r="5"/><text x="-24" y="-24">Nashville</text></g>
+                <g transform="translate(611 215)"><circle r="15"/><circle r="5"/><text x="-22" y="55">New York</text></g>
+              </g>
+            </svg>
+          </div>
+          <div class="map-stats">
+            <div><strong data-count="4">0</strong><span>cities</span></div>
+            <div><strong data-count="1200">0</strong><span>road trip miles</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide theme-misc" data-slide="6">
+        <div class="slide-shell centered-layout">
+          <p class="eyebrow">THE LITTLE THINGS</p>
+          <h2>The stats that<br><em>feel like us.</em></h2>
+          <div class="misc-grid reveal-card">
+            <article><span>Most repeated plan</span><strong>Stay in<br>& get food</strong><i>♥</i></article>
+            <article><span>Shared obsession</span><strong>One more<br>episode</strong><i>▶</i></article>
+            <article><span>Your superpower</span><strong>Making ordinary<br>days magic</strong><i>✦</i></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide theme-misc" data-slide="7">
+        <div class="slide-shell centered-layout timeline-layout">
+          <p class="eyebrow">OUR YEAR IN MOMENTS</p>
+          <h2>It wasn't just time.<br><em>It was our time.</em></h2>
+          <div class="timeline reveal-card">
+            <article><time>JAN</time><strong>First memory</strong><p>Where it all began</p></article>
+            <article><time>APR</time><strong>Favorite adventure</strong><p>The one we keep talking about</p></article>
+            <article><time>AUG</time><strong>Big little moment</strong><p>Something worth keeping</p></article>
+            <article><time>DEC</time><strong>This year, us</strong><p>Still choosing each other</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide theme-finale" data-slide="8">
+        <div class="finale-copy">
+          <p class="eyebrow">YOUR 2026 SOUNDTRACK</p>
+          <h2>Our top track:</h2>
+          <div class="record-wrap reveal-card">
+            <div class="record"><div class="record-label"><span>US</span><small>OUR FAVORITE</small></div></div>
+          </div>
+          <h1>Still <em>you.</em></h1>
+          <p class="final-line">In every replay. In every year.</p>
+          <button id="replay-button" class="primary-button">Replay our year <span>↻</span></button>
+        </div>
+      </section>
+    </div>
+
+    <nav class="nav-controls" aria-label="Slide navigation">
+      <button id="prev-button" class="nav-button" aria-label="Previous slide">←</button>
+      <button id="next-button" class="nav-button" aria-label="Next slide">→</button>
+    </nav>
+  </main>
+
+  <script src="config.private.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

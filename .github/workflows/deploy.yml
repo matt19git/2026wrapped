@@ -1,0 +1,42 @@
+name: Deploy Relationship Wrapped
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Create private password configuration
+        env:
+          REL_WRAPPED_PASSWORD: ${{ secrets.REL_WRAPPED_PASSWORD }}
+        run: node -e 'const c=require("crypto"); const p=process.env.REL_WRAPPED_PASSWORD || ""; if(!p){console.error("REL_WRAPPED_PASSWORD secret is missing"); process.exit(1)} const h=c.createHash("sha256").update(p).digest("hex"); require("fs").writeFileSync("config.private.js", `window.REL_WRAPPED_PASSWORD_HASH = ${JSON.stringify(h)};\n`);'
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
