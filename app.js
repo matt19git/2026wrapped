@@ -70,6 +70,10 @@ function showSlide(index, direction = 'next') {
   next.classList.add('active');
   setTimeout(() => old.classList.remove('exit-left', 'slide-enter-right'), 850);
   current = index;
+  const oldVideo = old.querySelector('video');
+  if (oldVideo) oldVideo.pause();
+  const activeVideo = next.querySelector('video');
+  if (activeVideo) activeVideo.play().catch(() => {});
   updateNavigation();
   animateSlideStats(next);
 }
